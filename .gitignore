@@ -1,6 +1,7 @@
 # Deploy keys — never commit these
 deploy_key
 deploy_key.pub
+PRIVATE_KEY_FOR_GITHUB.txt
 *.pem
 
 # OS / editor

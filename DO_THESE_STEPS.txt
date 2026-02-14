@@ -1,0 +1,35 @@
+========================================
+  FINAL STEPS (do these once)
+========================================
+
+1) RUN VPS SETUP (one time)
+   In PowerShell, from this folder run:
+     .\run-vps-setup.ps1
+   When prompted, enter your VPS password. This configures the server.
+
+2) ADD GITHUB SECRETS
+   - Create a repo on GitHub (e.g. amehrban.cloud), then add remote and push:
+     git remote add origin https://github.com/YOUR_USERNAME/amehrban.cloud.git
+     git branch -M main
+     git push -u origin main
+   - In the repo: Settings → Secrets and variables → Actions → New repository secret.
+   Add these 4 secrets:
+
+     Name: VPS_SSH_PRIVATE_KEY   Value: (paste full content of PRIVATE_KEY_FOR_GITHUB.txt)
+     Name: VPS_HOST              Value: 187.77.96.113
+     Name: VPS_USER              Value: root
+     Name: VPS_DEPLOY_PATH       Value: /var/www/amehrban.cloud
+
+   Then delete the key file: del PRIVATE_KEY_FOR_GITHUB.txt
+
+3) POINT DOMAIN (Hostinger)
+   In Hostinger DNS for amehrban.cloud add A records:
+     @   → 187.77.96.113
+     www → 187.77.96.113
+
+4) DONE
+   Every push to main will deploy the site. Edit cv.json and push to update.
+
+Optional: On the VPS, run for free HTTPS:
+   apt install -y certbot python3-certbot-nginx
+   certbot --nginx -d amehrban.cloud -d www.amehrban.cloud
