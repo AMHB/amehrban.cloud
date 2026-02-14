@@ -1,0 +1,10 @@
+# Deploy keys — never commit these
+deploy_key
+deploy_key.pub
+*.pem
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo

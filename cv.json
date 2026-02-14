@@ -1,0 +1,41 @@
+{
+  "name": "Your Name",
+  "title": "Software Engineer | Developer",
+  "tagline": "Building things that matter",
+  "email": "you@amehrban.cloud",
+  "location": "Your City, Country",
+  "bio": "Short professional summary. Edit this in cv.json and push — the site updates automatically via CI/CD.",
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/yourusername" },
+    { "label": "LinkedIn", "url": "https://linkedin.com/in/yourusername" },
+    { "label": "Twitter", "url": "https://twitter.com/yourusername" }
+  ],
+  "experience": [
+    {
+      "role": "Senior Developer",
+      "company": "Company Name",
+      "period": "2022 – Present",
+      "description": "Key responsibilities and achievements."
+    },
+    {
+      "role": "Developer",
+      "company": "Previous Company",
+      "period": "2020 – 2022",
+      "description": "What you did and impact."
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Sc. Computer Science",
+      "school": "University Name",
+      "period": "2016 – 2020"
+    }
+  ],
+  "skills": [
+    "JavaScript / TypeScript",
+    "React / Node.js",
+    "Python",
+    "CI/CD & DevOps",
+    "Cloud (AWS/GCP)"
+  ]
+}
